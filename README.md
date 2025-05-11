@@ -7,7 +7,7 @@
 </p>
 
 EoP automates the design of _zero-cost proxies_ (ZCPs).  
-On NAS-Bench-201 we achieve **Spearman ≥ 0.80 within 30 generations** (≈ 1 GPU h on a single RTX-4090), surpassing prior manual and automated proxy baselines.
+On NAS-Bench-201 we achieve **Spearman ≥ 0.80 within 30 generations** (≈ 1 GPU h on a single RTX-4090), surpassing prior manual proxy baselines.
 
 ---
 
