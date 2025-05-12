@@ -1,4 +1,4 @@
-# Auto Proxy Descovery (APD)
+# Auto Proxy Discovery (APD)
 
 **Official implementation of Revolutionizing Training-Free NAS: Towards Efficient Automatic Proxy Discovery via Large Language Models.**
 
