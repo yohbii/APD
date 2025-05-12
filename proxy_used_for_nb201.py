@@ -1,7 +1,7 @@
 import torch
 import torch.nn as nn
 
-def heuristic_4(model, inputs, targets):
+def proxy4(model, inputs, targets):
     bn_ranks = []
     ratios = []
     hooks = []
