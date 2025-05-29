@@ -46,11 +46,12 @@ def main():
     parser.add_argument('--structure', default='micro', help='(macro/micro)')
     parser.add_argument('--beta', type=float)
     parser.add_argument('--decay', type=float)
+    parser.add_argument('--num_layers', type=int, default=2)
     args = parser.parse_args()
     api = ChatAPI(deepseek_api_key=args.ds_api_key, openai_api_key=args.openai_api_key, gemini_api_key=args.gemini_api_key, grok_api_key=args.grok_api_key, llama_api_key=args.llama_api_key, claude_api_key=args.claude_api_key, qwen_api_key=args.qwen_api_key)
 
     prompts = read_prompts(args.prompt_path, args)
-    ac = ActorCritic(args.history_len * (args.num_action + 1), args.num_hidden, args.num_action, args.actor_lr, args.critic_lr, args.gamma, args.device)
+    ac = ActorCritic(args.history_len * (args.num_action + 1), args.num_hidden, args.num_action, args.actor_lr, args.critic_lr, args.gamma, args.device, args.num_layers)
     env = StrategyGenEnv(args.num_action, args.history_len)
 
     logger = get_logger(args.log_dir)
