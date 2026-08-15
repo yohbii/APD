@@ -1,3 +1,5 @@
+
+
 # Revolutionizing Training-Free NAS: Towards Efficient Automatic Proxy Discovery via Large Language Models (APD)
 
 **Official implementation of Revolutionizing Training-Free NAS: Towards Efficient Automatic Proxy Discovery via Large Language Models.**
@@ -16,7 +18,7 @@ On NAS-Bench-201 we achieve **Spearman ≥ 0.80 within 30 generations** (≈ 1 G
 ```bash
 pip install -r requirements.txt
 ```
-**You have to make sure that prompt folder has initialization.md.**
+**Ensure that the `prompt` folder contains `initialization.md`.**
 
 ---
 
